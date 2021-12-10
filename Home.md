@@ -18,6 +18,7 @@ Trying to use [C4 Architecture](https://c4model.com/) and [PlantUML](https://pla
 ![L2_cattoiio](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://raw.githubusercontent.com/powellkjr/cattoi.io/main/L2_cattoi.io.puml)
 
 ## Level 3 Component Diagrams ##
+![L3_cattoiio_web](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://raw.githubusercontent.com/powellkjr/cattoi.io/main/L3_cattoiio_webservice.puml)
 
 
 
