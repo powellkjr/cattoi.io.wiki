@@ -11,6 +11,7 @@ Trying to use [C4 Architecture](https://c4model.com/) and [PlantUML](https://pla
 
 ## Level 1 Context Diagram ##
 ![L1_cattoiio](https://raw.githubusercontent.com/powellkjr/cattoi.io/main/plantuml/L1_cattoi.svg)
+<img src="https://raw.githubusercontent.com/powellkjr/cattoi.io/main/plantuml/L1_cattoi.svg">
 
 ## Level 2 Container Diagrams ##
 ![L2_cattoiio](https://raw.githubusercontent.com/powellkjr/cattoi.io/main/plantuml/L2_cattoi.io.puml)
