@@ -9,8 +9,6 @@ There are a few features under test with this project.
 # C4 Model Documentation #
 Trying to use [C4 Architecture](https://c4model.com/) and [PlantUML](https://plantuml.com/) to document things
 
-
-
 ## Level 1 Context Diagram ##
 ![C4_Test](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://raw.githubusercontent.com/powellkjr/cattoi.io/main/Test.puml)
 
