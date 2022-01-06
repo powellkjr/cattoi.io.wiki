@@ -13,7 +13,7 @@ Trying to use [C4 Architecture](https://c4model.com/) and [PlantUML](https://pla
 <img src="https://raw.githubusercontent.com/powellkjr/cattoi.io/main/plantuml/L1_cattoi.svg">
 
 ## Level 2 Container Diagrams ##
-<img src="https://raw.githubusercontent.com/powellkjr/cattoi.io/main/plantuml/L2_cattoiio.svg">
+<img src="https://cdn.rawgit.com/powellkjr/cattoi.io/main/plantuml/L2_cattoiio.svg">
 
 ## Level 3 Component Diagrams ##
 <img src="https://raw.githubusercontent.com/powellkjr/cattoi.io/main/plantuml/L3_cattoiio_webservice.svg">
