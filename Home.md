@@ -20,7 +20,7 @@ Trying to use [C4 Architecture](https://c4model.com/) and [PlantUML](https://pla
 ## Level 3 Component Diagrams ##
 ![L3_cattoiio_web](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://raw.githubusercontent.com/powellkjr/cattoi.io/main/L3_cattoiio_webservice.puml)
 
-
+![L3_cattoiio_hardware](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://raw.githubusercontent.com/powellkjr/cattoi.io/main/L3_cattoiio_hardware.puml)
 
 
 # Gitlab Collaboration
